@@ -1,0 +1,43 @@
+.user-card{
+border: 1px solid black;
+border-radius: 8px;
+padding: 10px;
+margin: 20px 0px;
+max-width: 300px;
+box-shadow: 0 2px 4px black;
+display: flex;
+margin-right: 20px;
+flex-direction: column;
+position: relative;
+background-color: white;
+}
+
+.avatar{
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  background-color: tomato;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-size: 20px;
+  margin-right: 16px;
+}
+
+.name{
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+.mic-state{
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  margin-left: 280px;
+  font-size: 14px;
+  color: #666;
+  height: 20px;
+  width: 20px;
+}
